@@ -1,0 +1,126 @@
+/* =============================================
+   STYLE GÉNÉRAL DE LA PAGE
+   ============================================= */
+
+/* Supprime les marges par défaut du navigateur */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Style du corps de la page */
+body {
+  font-family: Arial, sans-serif;
+  color: black;
+  background-color: white;
+}
+
+
+/* =============================================
+   BARRE DE NAVIGATION
+   ============================================= */
+
+nav {
+  /* Les liens s'affichent en ligne à droite */
+  display: flex;
+  justify-content: flex-end;  /* aligne à droite */
+  gap: 24px;                  /* espace entre les liens */
+  padding: 12px 24px;
+  background-color: white;
+}
+
+/* Style des liens de navigation */
+nav a {
+  text-decoration: none;      /* supprime le soulignement */
+  color: black;
+  font-size: 0.9rem;
+}
+
+/* Effet au survol */
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+/* =============================================
+   SECTION HERO (grand bloc rouge)
+   ============================================= */
+
+.hero {
+  background-color: #E00000;  /* rouge vif comme dans le prototype */
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  font-size: 1rem;
+}
+
+
+/* =============================================
+   SECTIONS (A PROPOS & COMPETENCES)
+   ============================================= */
+
+/* Style commun aux deux sections */
+.section-apropos,
+.section-competences {
+  padding: 40px 32px;
+}
+
+/* Ligne de séparation entre les deux sections */
+.section-apropos {
+  border-bottom: 1px solid #cccccc;
+}
+
+/* Titre de chaque section */
+.section-apropos h2,
+.section-competences h2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  letter-spacing: 2px;        /* espacement des lettres comme dans le prototype */
+  margin-bottom: 16px;
+}
+
+/* Petit trait décoratif sous le titre */
+.ligne-separation {
+  width: 40px;
+  height: 3px;
+  background-color: #E00000;
+  margin-bottom: 20px;
+}
+
+/* Texte de la section A propos */
+.section-apropos p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #333333;
+  max-width: 600px;
+}
+
+/* Liste des compétences */
+.liste-competences {
+  list-style: none;           /* supprime les puces par défaut */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Chaque compétence */
+.liste-competences li {
+  font-size: 0.95rem;
+  color: #333333;
+  padding-left: 16px;
+  border-left: 3px solid #E00000; /* trait rouge à gauche */
+}
